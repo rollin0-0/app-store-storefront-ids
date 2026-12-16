@@ -1,5 +1,7 @@
 # Apple App Store 175 Storefront IDs & Category Genre IDs
 
+**English** | [简体中文](README.zh-CN.md)
+
 Complete, machine-readable dataset of all **175 Apple App Store countries and regions** (ISO 3166-1 alpha-2 codes + 6-digit `dsf` / `X-Apple-Store-Front` Storefront IDs) and **24 official App Store category Genre IDs**, maintained by [Store Switch (storeswitcher.com)](https://storeswitcher.com/).
 
 - **Interactive Searchable Table**: https://storeswitcher.com/app-store-storefront-ids
@@ -10,19 +12,34 @@ Complete, machine-readable dataset of all **175 Apple App Store countries and re
 
 ---
 
-## Dataset Files
+## Dataset & Example Files
 
-| File | Format | Records | Description |
-| --- | --- | ---: | --- |
-| [`data/storefront-ids.json`](data/storefront-ids.json) | JSON | 175 | All 175 ISO codes, 6-digit Storefront IDs (`dsf`), English & Chinese names, and storefront links |
-| [`data/storefront-ids.csv`](data/storefront-ids.csv) | CSV | 175 | Flat CSV table (`iso_code,storefront_id,name_en,name_zh,charts_url`) ready for Excel, SQL, or pandas |
-| [`data/app-store-genres.json`](data/app-store-genres.json) | JSON | 24 | Official 4-digit Apple App Store category Genre IDs used in Top Free / Paid / Grossing feeds |
+| File | Format | Description |
+| --- | --- | --- |
+| [`data/storefront-ids.json`](data/storefront-ids.json) | JSON (175) | All 175 ISO codes, 6-digit Storefront IDs (`dsf`), English & Chinese names, and storefront links |
+| [`data/storefront-ids.csv`](data/storefront-ids.csv) | CSV (175) | Flat CSV table (`iso_code,storefront_id,name_en,name_zh,charts_url`) ready for Excel, SQL, or pandas |
+| [`data/app-store-genres.json`](data/app-store-genres.json) | JSON (24) | Official 4-digit Apple App Store category Genre IDs used in Top Free / Paid / Grossing feeds |
+| [`examples/lookup.mjs`](examples/lookup.mjs) | Node.js 18+ | Zero-dependency CLI script to check app availability, local prices, ratings & Bundle ID across storefronts |
+| [`examples/lookup.py`](examples/lookup.py) | Python 3 | Zero-dependency Python standard-library CLI script with identical multi-country lookup support |
 
 ---
 
-## Quick Start & Developer Examples
+## Quick Start & Ready-to-Run CLI Scripts
 
-### 1. Country-Neutral vs Regional App Store URLs
+### 1. Run the Zero-Dependency CLI Examples (Node.js or Python)
+Check any iOS app by **numeric App ID** or **Bundle ID** across multiple countries right from your terminal:
+
+```bash
+# Node.js 18+ (zero dependencies)
+node examples/lookup.mjs 6475710257 --countries us,jp,cn,hk,gb,tr
+node examples/lookup.mjs com.store.switcher --countries us,jp,de
+
+# Python 3 (standard library only, no pip install needed)
+python3 examples/lookup.py 6475710257 --countries us,jp,cn,hk,gb,tr
+python3 examples/lookup.py com.store.switcher --countries us,jp,de
+```
+
+### 2. Country-Neutral vs Regional App Store URLs
 - **Country-neutral (recommended for sharing)** — routes every visitor to their own Apple Account storefront:
   ```text
   https://apps.apple.com/app/id6475710257
@@ -32,24 +49,12 @@ Complete, machine-readable dataset of all **175 Apple App Store countries and re
   https://apps.apple.com/jp/app/id6475710257
   ```
 
-### 2. Query App Availability, Local Pricing & Bundle ID via iTunes Lookup API
+### 3. Direct iTunes Lookup API Call (`curl`)
 ```bash
 curl "https://itunes.apple.com/lookup?id=6475710257&country=us"
 ```
 
-```javascript
-// Fetch localized metadata for an app across multiple storefronts
-const countries = ["us", "jp", "gb", "tr"];
-const results = await Promise.all(
-  countries.map((cc) =>
-    fetch(`https://itunes.apple.com/lookup?id=6475710257&country=${cc}`)
-      .then((r) => r.json())
-      .then((d) => ({ cc, app: d.results?.[0] ?? null }))
-  )
-);
-```
-
-### 3. `X-Apple-Store-Front` Header & `dsf` Storefront Routing
+### 4. `X-Apple-Store-Front` Header & `dsf` Storefront Routing
 Apple's internal storefront routing uses the 6-digit Storefront ID (`dsf`), for example:
 - United States (`US`): `143441` (header prefix `143441-1,29`)
 - Japan (`JP`): `143462`
@@ -303,4 +308,4 @@ All documentation and guide pages on `storeswitcher.com` support **Markdown cont
 
 ## License
 
-Data and documentation in this repository are released under the [MIT License](LICENSE). Apple and App Store are trademarks of Apple Inc. This project is an independent developer resource and is not affiliated with Apple.
+Data and code in this repository are released under the [MIT License](LICENSE). Apple and App Store are trademarks of Apple Inc. This project is an independent developer resource and is not affiliated with Apple.
