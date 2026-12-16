@@ -1,0 +1,177 @@
+{
+  "name": "Apple App Store Category Genre IDs",
+  "source": "https://storeswitcher.com/tools/app-store-top-charts",
+  "publisher": "Store Switcher",
+  "updatedAt": "2026-12-16",
+  "total": 24,
+  "genres": [
+    {
+      "genreId": "6014",
+      "nameEn": "Games",
+      "nameZh": "游戏",
+      "usTopFreeUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=us&chart=top-free&genre=6014",
+      "usTopGrossingUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=us&chart=top-grossing&genre=6014"
+    },
+    {
+      "genreId": "6005",
+      "nameEn": "Social Networking",
+      "nameZh": "社交",
+      "usTopFreeUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=us&chart=top-free&genre=6005",
+      "usTopGrossingUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=us&chart=top-grossing&genre=6005"
+    },
+    {
+      "genreId": "6007",
+      "nameEn": "Productivity",
+      "nameZh": "效率",
+      "usTopFreeUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=us&chart=top-free&genre=6007",
+      "usTopGrossingUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=us&chart=top-grossing&genre=6007"
+    },
+    {
+      "genreId": "6002",
+      "nameEn": "Utilities",
+      "nameZh": "工具",
+      "usTopFreeUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=us&chart=top-free&genre=6002",
+      "usTopGrossingUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=us&chart=top-grossing&genre=6002"
+    },
+    {
+      "genreId": "6008",
+      "nameEn": "Photo & Video",
+      "nameZh": "摄影与录像",
+      "usTopFreeUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=us&chart=top-free&genre=6008",
+      "usTopGrossingUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=us&chart=top-grossing&genre=6008"
+    },
+    {
+      "genreId": "6016",
+      "nameEn": "Entertainment",
+      "nameZh": "娱乐",
+      "usTopFreeUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=us&chart=top-free&genre=6016",
+      "usTopGrossingUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=us&chart=top-grossing&genre=6016"
+    },
+    {
+      "genreId": "6015",
+      "nameEn": "Finance",
+      "nameZh": "财务",
+      "usTopFreeUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=us&chart=top-free&genre=6015",
+      "usTopGrossingUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=us&chart=top-grossing&genre=6015"
+    },
+    {
+      "genreId": "6024",
+      "nameEn": "Shopping",
+      "nameZh": "购物",
+      "usTopFreeUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=us&chart=top-free&genre=6024",
+      "usTopGrossingUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=us&chart=top-grossing&genre=6024"
+    },
+    {
+      "genreId": "6017",
+      "nameEn": "Education",
+      "nameZh": "教育",
+      "usTopFreeUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=us&chart=top-free&genre=6017",
+      "usTopGrossingUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=us&chart=top-grossing&genre=6017"
+    },
+    {
+      "genreId": "6013",
+      "nameEn": "Health & Fitness",
+      "nameZh": "健康健美",
+      "usTopFreeUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=us&chart=top-free&genre=6013",
+      "usTopGrossingUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=us&chart=top-grossing&genre=6013"
+    },
+    {
+      "genreId": "6000",
+      "nameEn": "Business",
+      "nameZh": "商务",
+      "usTopFreeUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=us&chart=top-free&genre=6000",
+      "usTopGrossingUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=us&chart=top-grossing&genre=6000"
+    },
+    {
+      "genreId": "6012",
+      "nameEn": "Lifestyle",
+      "nameZh": "生活",
+      "usTopFreeUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=us&chart=top-free&genre=6012",
+      "usTopGrossingUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=us&chart=top-grossing&genre=6012"
+    },
+    {
+      "genreId": "6003",
+      "nameEn": "Travel",
+      "nameZh": "旅游",
+      "usTopFreeUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=us&chart=top-free&genre=6003",
+      "usTopGrossingUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=us&chart=top-grossing&genre=6003"
+    },
+    {
+      "genreId": "6011",
+      "nameEn": "Music",
+      "nameZh": "音乐",
+      "usTopFreeUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=us&chart=top-free&genre=6011",
+      "usTopGrossingUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=us&chart=top-grossing&genre=6011"
+    },
+    {
+      "genreId": "6023",
+      "nameEn": "Food & Drink",
+      "nameZh": "美食佳饮",
+      "usTopFreeUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=us&chart=top-free&genre=6023",
+      "usTopGrossingUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=us&chart=top-grossing&genre=6023"
+    },
+    {
+      "genreId": "6009",
+      "nameEn": "News",
+      "nameZh": "新闻",
+      "usTopFreeUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=us&chart=top-free&genre=6009",
+      "usTopGrossingUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=us&chart=top-grossing&genre=6009"
+    },
+    {
+      "genreId": "6018",
+      "nameEn": "Books",
+      "nameZh": "图书",
+      "usTopFreeUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=us&chart=top-free&genre=6018",
+      "usTopGrossingUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=us&chart=top-grossing&genre=6018"
+    },
+    {
+      "genreId": "6026",
+      "nameEn": "Developer Tools",
+      "nameZh": "开发者工具",
+      "usTopFreeUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=us&chart=top-free&genre=6026",
+      "usTopGrossingUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=us&chart=top-grossing&genre=6026"
+    },
+    {
+      "genreId": "6027",
+      "nameEn": "Graphics & Design",
+      "nameZh": "图形与设计",
+      "usTopFreeUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=us&chart=top-free&genre=6027",
+      "usTopGrossingUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=us&chart=top-grossing&genre=6027"
+    },
+    {
+      "genreId": "6020",
+      "nameEn": "Medical",
+      "nameZh": "医疗",
+      "usTopFreeUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=us&chart=top-free&genre=6020",
+      "usTopGrossingUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=us&chart=top-grossing&genre=6020"
+    },
+    {
+      "genreId": "6010",
+      "nameEn": "Navigation",
+      "nameZh": "导航",
+      "usTopFreeUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=us&chart=top-free&genre=6010",
+      "usTopGrossingUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=us&chart=top-grossing&genre=6010"
+    },
+    {
+      "genreId": "6004",
+      "nameEn": "Sports",
+      "nameZh": "体育",
+      "usTopFreeUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=us&chart=top-free&genre=6004",
+      "usTopGrossingUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=us&chart=top-grossing&genre=6004"
+    },
+    {
+      "genreId": "6001",
+      "nameEn": "Weather",
+      "nameZh": "天气",
+      "usTopFreeUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=us&chart=top-free&genre=6001",
+      "usTopGrossingUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=us&chart=top-grossing&genre=6001"
+    },
+    {
+      "genreId": "6006",
+      "nameEn": "Reference",
+      "nameZh": "参考",
+      "usTopFreeUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=us&chart=top-free&genre=6006",
+      "usTopGrossingUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=us&chart=top-grossing&genre=6006"
+    }
+  ]
+}

@@ -1,0 +1,1591 @@
+{
+  "name": "Apple App Store 175 Country Codes and Storefront IDs",
+  "source": "https://storeswitcher.com/app-store-storefront-ids",
+  "publisher": "Store Switcher",
+  "updatedAt": "2026-12-16",
+  "total": 175,
+  "fields": {
+    "isoCode": "ISO 3166-1 alpha-2 uppercase country or region code",
+    "storefrontId": "6-digit Apple App Store Storefront ID (dsf / X-Apple-Store-Front prefix)",
+    "nameEn": "English country or region name",
+    "nameZh": "Simplified Chinese country or region name",
+    "chartsUrl": "Live App Store Top Charts page on storeswitcher.com"
+  },
+  "storefronts": [
+    {
+      "isoCode": "AE",
+      "countryCode": "ae",
+      "storefrontId": "143481",
+      "nameEn": "UAE",
+      "nameZh": "阿联酋",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=ae",
+      "appStoreBaseUrl": "https://apps.apple.com/ae/"
+    },
+    {
+      "isoCode": "AF",
+      "countryCode": "af",
+      "storefrontId": "143610",
+      "nameEn": "Afghanistan",
+      "nameZh": "阿富汗",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=af",
+      "appStoreBaseUrl": "https://apps.apple.com/af/"
+    },
+    {
+      "isoCode": "AG",
+      "countryCode": "ag",
+      "storefrontId": "143540",
+      "nameEn": "Antigua & Barbuda",
+      "nameZh": "安提瓜和巴布达",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=ag",
+      "appStoreBaseUrl": "https://apps.apple.com/ag/"
+    },
+    {
+      "isoCode": "AI",
+      "countryCode": "ai",
+      "storefrontId": "143538",
+      "nameEn": "Anguilla",
+      "nameZh": "安圭拉",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=ai",
+      "appStoreBaseUrl": "https://apps.apple.com/ai/"
+    },
+    {
+      "isoCode": "AL",
+      "countryCode": "al",
+      "storefrontId": "143575",
+      "nameEn": "Albania",
+      "nameZh": "阿尔巴尼亚",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=al",
+      "appStoreBaseUrl": "https://apps.apple.com/al/"
+    },
+    {
+      "isoCode": "AM",
+      "countryCode": "am",
+      "storefrontId": "143524",
+      "nameEn": "Armenia",
+      "nameZh": "亚美尼亚",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=am",
+      "appStoreBaseUrl": "https://apps.apple.com/am/"
+    },
+    {
+      "isoCode": "AO",
+      "countryCode": "ao",
+      "storefrontId": "143564",
+      "nameEn": "Angola",
+      "nameZh": "安哥拉",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=ao",
+      "appStoreBaseUrl": "https://apps.apple.com/ao/"
+    },
+    {
+      "isoCode": "AR",
+      "countryCode": "ar",
+      "storefrontId": "143505",
+      "nameEn": "Argentina",
+      "nameZh": "阿根廷",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=ar",
+      "appStoreBaseUrl": "https://apps.apple.com/ar/"
+    },
+    {
+      "isoCode": "AT",
+      "countryCode": "at",
+      "storefrontId": "143445",
+      "nameEn": "Austria",
+      "nameZh": "奥地利",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=at",
+      "appStoreBaseUrl": "https://apps.apple.com/at/"
+    },
+    {
+      "isoCode": "AU",
+      "countryCode": "au",
+      "storefrontId": "143460",
+      "nameEn": "Australia",
+      "nameZh": "澳大利亚",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=au",
+      "appStoreBaseUrl": "https://apps.apple.com/au/"
+    },
+    {
+      "isoCode": "AZ",
+      "countryCode": "az",
+      "storefrontId": "143568",
+      "nameEn": "Azerbaijan",
+      "nameZh": "阿塞拜疆",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=az",
+      "appStoreBaseUrl": "https://apps.apple.com/az/"
+    },
+    {
+      "isoCode": "BA",
+      "countryCode": "ba",
+      "storefrontId": "143612",
+      "nameEn": "Bosnia & Herzegovina",
+      "nameZh": "波斯尼亚和黑塞哥维那",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=ba",
+      "appStoreBaseUrl": "https://apps.apple.com/ba/"
+    },
+    {
+      "isoCode": "BB",
+      "countryCode": "bb",
+      "storefrontId": "143541",
+      "nameEn": "Barbados",
+      "nameZh": "巴巴多斯",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=bb",
+      "appStoreBaseUrl": "https://apps.apple.com/bb/"
+    },
+    {
+      "isoCode": "BE",
+      "countryCode": "be",
+      "storefrontId": "143446",
+      "nameEn": "Belgium",
+      "nameZh": "比利时",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=be",
+      "appStoreBaseUrl": "https://apps.apple.com/be/"
+    },
+    {
+      "isoCode": "BF",
+      "countryCode": "bf",
+      "storefrontId": "143578",
+      "nameEn": "Burkina Faso",
+      "nameZh": "布基纳法索",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=bf",
+      "appStoreBaseUrl": "https://apps.apple.com/bf/"
+    },
+    {
+      "isoCode": "BG",
+      "countryCode": "bg",
+      "storefrontId": "143526",
+      "nameEn": "Bulgaria",
+      "nameZh": "保加利亚",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=bg",
+      "appStoreBaseUrl": "https://apps.apple.com/bg/"
+    },
+    {
+      "isoCode": "BH",
+      "countryCode": "bh",
+      "storefrontId": "143559",
+      "nameEn": "Bahrain",
+      "nameZh": "巴林",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=bh",
+      "appStoreBaseUrl": "https://apps.apple.com/bh/"
+    },
+    {
+      "isoCode": "BJ",
+      "countryCode": "bj",
+      "storefrontId": "143576",
+      "nameEn": "Benin",
+      "nameZh": "贝宁",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=bj",
+      "appStoreBaseUrl": "https://apps.apple.com/bj/"
+    },
+    {
+      "isoCode": "BM",
+      "countryCode": "bm",
+      "storefrontId": "143542",
+      "nameEn": "Bermuda",
+      "nameZh": "百慕大",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=bm",
+      "appStoreBaseUrl": "https://apps.apple.com/bm/"
+    },
+    {
+      "isoCode": "BN",
+      "countryCode": "bn",
+      "storefrontId": "143560",
+      "nameEn": "Brunei",
+      "nameZh": "文莱",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=bn",
+      "appStoreBaseUrl": "https://apps.apple.com/bn/"
+    },
+    {
+      "isoCode": "BO",
+      "countryCode": "bo",
+      "storefrontId": "143556",
+      "nameEn": "Bolivia",
+      "nameZh": "玻利维亚",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=bo",
+      "appStoreBaseUrl": "https://apps.apple.com/bo/"
+    },
+    {
+      "isoCode": "BR",
+      "countryCode": "br",
+      "storefrontId": "143503",
+      "nameEn": "Brazil",
+      "nameZh": "巴西",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=br",
+      "appStoreBaseUrl": "https://apps.apple.com/br/"
+    },
+    {
+      "isoCode": "BS",
+      "countryCode": "bs",
+      "storefrontId": "143539",
+      "nameEn": "Bahamas",
+      "nameZh": "巴哈马",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=bs",
+      "appStoreBaseUrl": "https://apps.apple.com/bs/"
+    },
+    {
+      "isoCode": "BT",
+      "countryCode": "bt",
+      "storefrontId": "143577",
+      "nameEn": "Bhutan",
+      "nameZh": "不丹",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=bt",
+      "appStoreBaseUrl": "https://apps.apple.com/bt/"
+    },
+    {
+      "isoCode": "BW",
+      "countryCode": "bw",
+      "storefrontId": "143525",
+      "nameEn": "Botswana",
+      "nameZh": "博茨瓦纳",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=bw",
+      "appStoreBaseUrl": "https://apps.apple.com/bw/"
+    },
+    {
+      "isoCode": "BY",
+      "countryCode": "by",
+      "storefrontId": "143565",
+      "nameEn": "Belarus",
+      "nameZh": "白俄罗斯",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=by",
+      "appStoreBaseUrl": "https://apps.apple.com/by/"
+    },
+    {
+      "isoCode": "BZ",
+      "countryCode": "bz",
+      "storefrontId": "143555",
+      "nameEn": "Belize",
+      "nameZh": "伯利兹",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=bz",
+      "appStoreBaseUrl": "https://apps.apple.com/bz/"
+    },
+    {
+      "isoCode": "CA",
+      "countryCode": "ca",
+      "storefrontId": "143455",
+      "nameEn": "Canada",
+      "nameZh": "加拿大",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=ca",
+      "appStoreBaseUrl": "https://apps.apple.com/ca/"
+    },
+    {
+      "isoCode": "CD",
+      "countryCode": "cd",
+      "storefrontId": "143613",
+      "nameEn": "Congo - Kinshasa",
+      "nameZh": "刚果（金）",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=cd",
+      "appStoreBaseUrl": "https://apps.apple.com/cd/"
+    },
+    {
+      "isoCode": "CG",
+      "countryCode": "cg",
+      "storefrontId": "143582",
+      "nameEn": "Congo - Brazzaville",
+      "nameZh": "刚果（布）",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=cg",
+      "appStoreBaseUrl": "https://apps.apple.com/cg/"
+    },
+    {
+      "isoCode": "CH",
+      "countryCode": "ch",
+      "storefrontId": "143459",
+      "nameEn": "Switzerland",
+      "nameZh": "瑞士",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=ch",
+      "appStoreBaseUrl": "https://apps.apple.com/ch/"
+    },
+    {
+      "isoCode": "CI",
+      "countryCode": "ci",
+      "storefrontId": "143527",
+      "nameEn": "Côte d’Ivoire",
+      "nameZh": "科特迪瓦",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=ci",
+      "appStoreBaseUrl": "https://apps.apple.com/ci/"
+    },
+    {
+      "isoCode": "CL",
+      "countryCode": "cl",
+      "storefrontId": "143483",
+      "nameEn": "Chile",
+      "nameZh": "智利",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=cl",
+      "appStoreBaseUrl": "https://apps.apple.com/cl/"
+    },
+    {
+      "isoCode": "CM",
+      "countryCode": "cm",
+      "storefrontId": "143574",
+      "nameEn": "Cameroon",
+      "nameZh": "喀麦隆",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=cm",
+      "appStoreBaseUrl": "https://apps.apple.com/cm/"
+    },
+    {
+      "isoCode": "CN",
+      "countryCode": "cn",
+      "storefrontId": "143465",
+      "nameEn": "China",
+      "nameZh": "中国",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=cn",
+      "appStoreBaseUrl": "https://apps.apple.com/cn/"
+    },
+    {
+      "isoCode": "CO",
+      "countryCode": "co",
+      "storefrontId": "143501",
+      "nameEn": "Colombia",
+      "nameZh": "哥伦比亚",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=co",
+      "appStoreBaseUrl": "https://apps.apple.com/co/"
+    },
+    {
+      "isoCode": "CR",
+      "countryCode": "cr",
+      "storefrontId": "143495",
+      "nameEn": "Costa Rica",
+      "nameZh": "哥斯达黎加",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=cr",
+      "appStoreBaseUrl": "https://apps.apple.com/cr/"
+    },
+    {
+      "isoCode": "CV",
+      "countryCode": "cv",
+      "storefrontId": "143580",
+      "nameEn": "Cape Verde",
+      "nameZh": "佛得角",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=cv",
+      "appStoreBaseUrl": "https://apps.apple.com/cv/"
+    },
+    {
+      "isoCode": "CY",
+      "countryCode": "cy",
+      "storefrontId": "143557",
+      "nameEn": "Cyprus",
+      "nameZh": "塞浦路斯",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=cy",
+      "appStoreBaseUrl": "https://apps.apple.com/cy/"
+    },
+    {
+      "isoCode": "CZ",
+      "countryCode": "cz",
+      "storefrontId": "143489",
+      "nameEn": "Czechia",
+      "nameZh": "捷克",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=cz",
+      "appStoreBaseUrl": "https://apps.apple.com/cz/"
+    },
+    {
+      "isoCode": "DE",
+      "countryCode": "de",
+      "storefrontId": "143443",
+      "nameEn": "Germany",
+      "nameZh": "德国",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=de",
+      "appStoreBaseUrl": "https://apps.apple.com/de/"
+    },
+    {
+      "isoCode": "DK",
+      "countryCode": "dk",
+      "storefrontId": "143458",
+      "nameEn": "Denmark",
+      "nameZh": "丹麦",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=dk",
+      "appStoreBaseUrl": "https://apps.apple.com/dk/"
+    },
+    {
+      "isoCode": "DM",
+      "countryCode": "dm",
+      "storefrontId": "143545",
+      "nameEn": "Dominica",
+      "nameZh": "多米尼克",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=dm",
+      "appStoreBaseUrl": "https://apps.apple.com/dm/"
+    },
+    {
+      "isoCode": "DO",
+      "countryCode": "do",
+      "storefrontId": "143508",
+      "nameEn": "Dominican Republic",
+      "nameZh": "多米尼加共和国",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=do",
+      "appStoreBaseUrl": "https://apps.apple.com/do/"
+    },
+    {
+      "isoCode": "DZ",
+      "countryCode": "dz",
+      "storefrontId": "143563",
+      "nameEn": "Algeria",
+      "nameZh": "阿尔及利亚",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=dz",
+      "appStoreBaseUrl": "https://apps.apple.com/dz/"
+    },
+    {
+      "isoCode": "EC",
+      "countryCode": "ec",
+      "storefrontId": "143509",
+      "nameEn": "Ecuador",
+      "nameZh": "厄瓜多尔",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=ec",
+      "appStoreBaseUrl": "https://apps.apple.com/ec/"
+    },
+    {
+      "isoCode": "EE",
+      "countryCode": "ee",
+      "storefrontId": "143518",
+      "nameEn": "Estonia",
+      "nameZh": "爱沙尼亚",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=ee",
+      "appStoreBaseUrl": "https://apps.apple.com/ee/"
+    },
+    {
+      "isoCode": "EG",
+      "countryCode": "eg",
+      "storefrontId": "143516",
+      "nameEn": "Egypt",
+      "nameZh": "埃及",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=eg",
+      "appStoreBaseUrl": "https://apps.apple.com/eg/"
+    },
+    {
+      "isoCode": "ES",
+      "countryCode": "es",
+      "storefrontId": "143454",
+      "nameEn": "Spain",
+      "nameZh": "西班牙",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=es",
+      "appStoreBaseUrl": "https://apps.apple.com/es/"
+    },
+    {
+      "isoCode": "FI",
+      "countryCode": "fi",
+      "storefrontId": "143447",
+      "nameEn": "Finland",
+      "nameZh": "芬兰",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=fi",
+      "appStoreBaseUrl": "https://apps.apple.com/fi/"
+    },
+    {
+      "isoCode": "FJ",
+      "countryCode": "fj",
+      "storefrontId": "143583",
+      "nameEn": "Fiji",
+      "nameZh": "斐济",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=fj",
+      "appStoreBaseUrl": "https://apps.apple.com/fj/"
+    },
+    {
+      "isoCode": "FM",
+      "countryCode": "fm",
+      "storefrontId": "143591",
+      "nameEn": "Micronesia",
+      "nameZh": "密克罗尼西亚",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=fm",
+      "appStoreBaseUrl": "https://apps.apple.com/fm/"
+    },
+    {
+      "isoCode": "FR",
+      "countryCode": "fr",
+      "storefrontId": "143442",
+      "nameEn": "France",
+      "nameZh": "法国",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=fr",
+      "appStoreBaseUrl": "https://apps.apple.com/fr/"
+    },
+    {
+      "isoCode": "GA",
+      "countryCode": "ga",
+      "storefrontId": "143614",
+      "nameEn": "Gabon",
+      "nameZh": "加蓬",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=ga",
+      "appStoreBaseUrl": "https://apps.apple.com/ga/"
+    },
+    {
+      "isoCode": "GB",
+      "countryCode": "gb",
+      "storefrontId": "143444",
+      "nameEn": "United Kingdom",
+      "nameZh": "英国",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=gb",
+      "appStoreBaseUrl": "https://apps.apple.com/gb/"
+    },
+    {
+      "isoCode": "GD",
+      "countryCode": "gd",
+      "storefrontId": "143546",
+      "nameEn": "Grenada",
+      "nameZh": "格林纳达",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=gd",
+      "appStoreBaseUrl": "https://apps.apple.com/gd/"
+    },
+    {
+      "isoCode": "GE",
+      "countryCode": "ge",
+      "storefrontId": "143615",
+      "nameEn": "Georgia",
+      "nameZh": "格鲁吉亚",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=ge",
+      "appStoreBaseUrl": "https://apps.apple.com/ge/"
+    },
+    {
+      "isoCode": "GH",
+      "countryCode": "gh",
+      "storefrontId": "143573",
+      "nameEn": "Ghana",
+      "nameZh": "加纳",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=gh",
+      "appStoreBaseUrl": "https://apps.apple.com/gh/"
+    },
+    {
+      "isoCode": "GM",
+      "countryCode": "gm",
+      "storefrontId": "143584",
+      "nameEn": "Gambia",
+      "nameZh": "冈比亚",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=gm",
+      "appStoreBaseUrl": "https://apps.apple.com/gm/"
+    },
+    {
+      "isoCode": "GR",
+      "countryCode": "gr",
+      "storefrontId": "143448",
+      "nameEn": "Greece",
+      "nameZh": "希腊",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=gr",
+      "appStoreBaseUrl": "https://apps.apple.com/gr/"
+    },
+    {
+      "isoCode": "GT",
+      "countryCode": "gt",
+      "storefrontId": "143504",
+      "nameEn": "Guatemala",
+      "nameZh": "危地马拉",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=gt",
+      "appStoreBaseUrl": "https://apps.apple.com/gt/"
+    },
+    {
+      "isoCode": "GW",
+      "countryCode": "gw",
+      "storefrontId": "143585",
+      "nameEn": "Guinea-Bissau",
+      "nameZh": "几内亚比绍",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=gw",
+      "appStoreBaseUrl": "https://apps.apple.com/gw/"
+    },
+    {
+      "isoCode": "GY",
+      "countryCode": "gy",
+      "storefrontId": "143553",
+      "nameEn": "Guyana",
+      "nameZh": "圭亚那",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=gy",
+      "appStoreBaseUrl": "https://apps.apple.com/gy/"
+    },
+    {
+      "isoCode": "HK",
+      "countryCode": "hk",
+      "storefrontId": "143463",
+      "nameEn": "Hong Kong SAR China",
+      "nameZh": "中国香港特别行政区",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=hk",
+      "appStoreBaseUrl": "https://apps.apple.com/hk/"
+    },
+    {
+      "isoCode": "HN",
+      "countryCode": "hn",
+      "storefrontId": "143510",
+      "nameEn": "Honduras",
+      "nameZh": "洪都拉斯",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=hn",
+      "appStoreBaseUrl": "https://apps.apple.com/hn/"
+    },
+    {
+      "isoCode": "HR",
+      "countryCode": "hr",
+      "storefrontId": "143494",
+      "nameEn": "Croatia",
+      "nameZh": "克罗地亚",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=hr",
+      "appStoreBaseUrl": "https://apps.apple.com/hr/"
+    },
+    {
+      "isoCode": "HU",
+      "countryCode": "hu",
+      "storefrontId": "143482",
+      "nameEn": "Hungary",
+      "nameZh": "匈牙利",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=hu",
+      "appStoreBaseUrl": "https://apps.apple.com/hu/"
+    },
+    {
+      "isoCode": "ID",
+      "countryCode": "id",
+      "storefrontId": "143476",
+      "nameEn": "Indonesia",
+      "nameZh": "印度尼西亚",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=id",
+      "appStoreBaseUrl": "https://apps.apple.com/id/"
+    },
+    {
+      "isoCode": "IE",
+      "countryCode": "ie",
+      "storefrontId": "143449",
+      "nameEn": "Ireland",
+      "nameZh": "爱尔兰",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=ie",
+      "appStoreBaseUrl": "https://apps.apple.com/ie/"
+    },
+    {
+      "isoCode": "IL",
+      "countryCode": "il",
+      "storefrontId": "143491",
+      "nameEn": "Israel",
+      "nameZh": "以色列",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=il",
+      "appStoreBaseUrl": "https://apps.apple.com/il/"
+    },
+    {
+      "isoCode": "IN",
+      "countryCode": "in",
+      "storefrontId": "143467",
+      "nameEn": "India",
+      "nameZh": "印度",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=in",
+      "appStoreBaseUrl": "https://apps.apple.com/in/"
+    },
+    {
+      "isoCode": "IQ",
+      "countryCode": "iq",
+      "storefrontId": "143617",
+      "nameEn": "Iraq",
+      "nameZh": "伊拉克",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=iq",
+      "appStoreBaseUrl": "https://apps.apple.com/iq/"
+    },
+    {
+      "isoCode": "IS",
+      "countryCode": "is",
+      "storefrontId": "143558",
+      "nameEn": "Iceland",
+      "nameZh": "冰岛",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=is",
+      "appStoreBaseUrl": "https://apps.apple.com/is/"
+    },
+    {
+      "isoCode": "IT",
+      "countryCode": "it",
+      "storefrontId": "143450",
+      "nameEn": "Italy",
+      "nameZh": "意大利",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=it",
+      "appStoreBaseUrl": "https://apps.apple.com/it/"
+    },
+    {
+      "isoCode": "JM",
+      "countryCode": "jm",
+      "storefrontId": "143511",
+      "nameEn": "Jamaica",
+      "nameZh": "牙买加",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=jm",
+      "appStoreBaseUrl": "https://apps.apple.com/jm/"
+    },
+    {
+      "isoCode": "JO",
+      "countryCode": "jo",
+      "storefrontId": "143528",
+      "nameEn": "Jordan",
+      "nameZh": "约旦",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=jo",
+      "appStoreBaseUrl": "https://apps.apple.com/jo/"
+    },
+    {
+      "isoCode": "JP",
+      "countryCode": "jp",
+      "storefrontId": "143462",
+      "nameEn": "Japan",
+      "nameZh": "日本",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=jp",
+      "appStoreBaseUrl": "https://apps.apple.com/jp/"
+    },
+    {
+      "isoCode": "KE",
+      "countryCode": "ke",
+      "storefrontId": "143529",
+      "nameEn": "Kenya",
+      "nameZh": "肯尼亚",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=ke",
+      "appStoreBaseUrl": "https://apps.apple.com/ke/"
+    },
+    {
+      "isoCode": "KG",
+      "countryCode": "kg",
+      "storefrontId": "143586",
+      "nameEn": "Kyrgyzstan",
+      "nameZh": "吉尔吉斯斯坦",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=kg",
+      "appStoreBaseUrl": "https://apps.apple.com/kg/"
+    },
+    {
+      "isoCode": "KH",
+      "countryCode": "kh",
+      "storefrontId": "143579",
+      "nameEn": "Cambodia",
+      "nameZh": "柬埔寨",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=kh",
+      "appStoreBaseUrl": "https://apps.apple.com/kh/"
+    },
+    {
+      "isoCode": "KN",
+      "countryCode": "kn",
+      "storefrontId": "143548",
+      "nameEn": "St. Kitts & Nevis",
+      "nameZh": "圣基茨和尼维斯",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=kn",
+      "appStoreBaseUrl": "https://apps.apple.com/kn/"
+    },
+    {
+      "isoCode": "KR",
+      "countryCode": "kr",
+      "storefrontId": "143466",
+      "nameEn": "South Korea",
+      "nameZh": "韩国",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=kr",
+      "appStoreBaseUrl": "https://apps.apple.com/kr/"
+    },
+    {
+      "isoCode": "KW",
+      "countryCode": "kw",
+      "storefrontId": "143493",
+      "nameEn": "Kuwait",
+      "nameZh": "科威特",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=kw",
+      "appStoreBaseUrl": "https://apps.apple.com/kw/"
+    },
+    {
+      "isoCode": "KY",
+      "countryCode": "ky",
+      "storefrontId": "143544",
+      "nameEn": "Cayman Islands",
+      "nameZh": "开曼群岛",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=ky",
+      "appStoreBaseUrl": "https://apps.apple.com/ky/"
+    },
+    {
+      "isoCode": "KZ",
+      "countryCode": "kz",
+      "storefrontId": "143517",
+      "nameEn": "Kazakhstan",
+      "nameZh": "哈萨克斯坦",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=kz",
+      "appStoreBaseUrl": "https://apps.apple.com/kz/"
+    },
+    {
+      "isoCode": "LA",
+      "countryCode": "la",
+      "storefrontId": "143587",
+      "nameEn": "Laos",
+      "nameZh": "老挝",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=la",
+      "appStoreBaseUrl": "https://apps.apple.com/la/"
+    },
+    {
+      "isoCode": "LB",
+      "countryCode": "lb",
+      "storefrontId": "143497",
+      "nameEn": "Lebanon",
+      "nameZh": "黎巴嫩",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=lb",
+      "appStoreBaseUrl": "https://apps.apple.com/lb/"
+    },
+    {
+      "isoCode": "LC",
+      "countryCode": "lc",
+      "storefrontId": "143549",
+      "nameEn": "St. Lucia",
+      "nameZh": "圣卢西亚",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=lc",
+      "appStoreBaseUrl": "https://apps.apple.com/lc/"
+    },
+    {
+      "isoCode": "LK",
+      "countryCode": "lk",
+      "storefrontId": "143486",
+      "nameEn": "Sri Lanka",
+      "nameZh": "斯里兰卡",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=lk",
+      "appStoreBaseUrl": "https://apps.apple.com/lk/"
+    },
+    {
+      "isoCode": "LR",
+      "countryCode": "lr",
+      "storefrontId": "143588",
+      "nameEn": "Liberia",
+      "nameZh": "利比里亚",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=lr",
+      "appStoreBaseUrl": "https://apps.apple.com/lr/"
+    },
+    {
+      "isoCode": "LT",
+      "countryCode": "lt",
+      "storefrontId": "143520",
+      "nameEn": "Lithuania",
+      "nameZh": "立陶宛",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=lt",
+      "appStoreBaseUrl": "https://apps.apple.com/lt/"
+    },
+    {
+      "isoCode": "LU",
+      "countryCode": "lu",
+      "storefrontId": "143451",
+      "nameEn": "Luxembourg",
+      "nameZh": "卢森堡",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=lu",
+      "appStoreBaseUrl": "https://apps.apple.com/lu/"
+    },
+    {
+      "isoCode": "LV",
+      "countryCode": "lv",
+      "storefrontId": "143519",
+      "nameEn": "Latvia",
+      "nameZh": "拉脱维亚",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=lv",
+      "appStoreBaseUrl": "https://apps.apple.com/lv/"
+    },
+    {
+      "isoCode": "LY",
+      "countryCode": "ly",
+      "storefrontId": "143567",
+      "nameEn": "Libya",
+      "nameZh": "利比亚",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=ly",
+      "appStoreBaseUrl": "https://apps.apple.com/ly/"
+    },
+    {
+      "isoCode": "MA",
+      "countryCode": "ma",
+      "storefrontId": "143620",
+      "nameEn": "Morocco",
+      "nameZh": "摩洛哥",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=ma",
+      "appStoreBaseUrl": "https://apps.apple.com/ma/"
+    },
+    {
+      "isoCode": "MD",
+      "countryCode": "md",
+      "storefrontId": "143523",
+      "nameEn": "Moldova",
+      "nameZh": "摩尔多瓦",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=md",
+      "appStoreBaseUrl": "https://apps.apple.com/md/"
+    },
+    {
+      "isoCode": "ME",
+      "countryCode": "me",
+      "storefrontId": "143619",
+      "nameEn": "Montenegro",
+      "nameZh": "黑山",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=me",
+      "appStoreBaseUrl": "https://apps.apple.com/me/"
+    },
+    {
+      "isoCode": "MG",
+      "countryCode": "mg",
+      "storefrontId": "143531",
+      "nameEn": "Madagascar",
+      "nameZh": "马达加斯加",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=mg",
+      "appStoreBaseUrl": "https://apps.apple.com/mg/"
+    },
+    {
+      "isoCode": "MK",
+      "countryCode": "mk",
+      "storefrontId": "143530",
+      "nameEn": "North Macedonia",
+      "nameZh": "北马其顿",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=mk",
+      "appStoreBaseUrl": "https://apps.apple.com/mk/"
+    },
+    {
+      "isoCode": "ML",
+      "countryCode": "ml",
+      "storefrontId": "143532",
+      "nameEn": "Mali",
+      "nameZh": "马里",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=ml",
+      "appStoreBaseUrl": "https://apps.apple.com/ml/"
+    },
+    {
+      "isoCode": "MM",
+      "countryCode": "mm",
+      "storefrontId": "143570",
+      "nameEn": "Myanmar (Burma)",
+      "nameZh": "缅甸",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=mm",
+      "appStoreBaseUrl": "https://apps.apple.com/mm/"
+    },
+    {
+      "isoCode": "MN",
+      "countryCode": "mn",
+      "storefrontId": "143592",
+      "nameEn": "Mongolia",
+      "nameZh": "蒙古",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=mn",
+      "appStoreBaseUrl": "https://apps.apple.com/mn/"
+    },
+    {
+      "isoCode": "MO",
+      "countryCode": "mo",
+      "storefrontId": "143515",
+      "nameEn": "Macao SAR China",
+      "nameZh": "中国澳门特别行政区",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=mo",
+      "appStoreBaseUrl": "https://apps.apple.com/mo/"
+    },
+    {
+      "isoCode": "MR",
+      "countryCode": "mr",
+      "storefrontId": "143590",
+      "nameEn": "Mauritania",
+      "nameZh": "毛里塔尼亚",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=mr",
+      "appStoreBaseUrl": "https://apps.apple.com/mr/"
+    },
+    {
+      "isoCode": "MS",
+      "countryCode": "ms",
+      "storefrontId": "143547",
+      "nameEn": "Montserrat",
+      "nameZh": "蒙特塞拉特",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=ms",
+      "appStoreBaseUrl": "https://apps.apple.com/ms/"
+    },
+    {
+      "isoCode": "MT",
+      "countryCode": "mt",
+      "storefrontId": "143521",
+      "nameEn": "Malta",
+      "nameZh": "马耳他",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=mt",
+      "appStoreBaseUrl": "https://apps.apple.com/mt/"
+    },
+    {
+      "isoCode": "MU",
+      "countryCode": "mu",
+      "storefrontId": "143533",
+      "nameEn": "Mauritius",
+      "nameZh": "毛里求斯",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=mu",
+      "appStoreBaseUrl": "https://apps.apple.com/mu/"
+    },
+    {
+      "isoCode": "MV",
+      "countryCode": "mv",
+      "storefrontId": "143488",
+      "nameEn": "Maldives",
+      "nameZh": "马尔代夫",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=mv",
+      "appStoreBaseUrl": "https://apps.apple.com/mv/"
+    },
+    {
+      "isoCode": "MW",
+      "countryCode": "mw",
+      "storefrontId": "143589",
+      "nameEn": "Malawi",
+      "nameZh": "马拉维",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=mw",
+      "appStoreBaseUrl": "https://apps.apple.com/mw/"
+    },
+    {
+      "isoCode": "MX",
+      "countryCode": "mx",
+      "storefrontId": "143468",
+      "nameEn": "Mexico",
+      "nameZh": "墨西哥",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=mx",
+      "appStoreBaseUrl": "https://apps.apple.com/mx/"
+    },
+    {
+      "isoCode": "MY",
+      "countryCode": "my",
+      "storefrontId": "143473",
+      "nameEn": "Malaysia",
+      "nameZh": "马来西亚",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=my",
+      "appStoreBaseUrl": "https://apps.apple.com/my/"
+    },
+    {
+      "isoCode": "MZ",
+      "countryCode": "mz",
+      "storefrontId": "143593",
+      "nameEn": "Mozambique",
+      "nameZh": "莫桑比克",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=mz",
+      "appStoreBaseUrl": "https://apps.apple.com/mz/"
+    },
+    {
+      "isoCode": "NA",
+      "countryCode": "na",
+      "storefrontId": "143594",
+      "nameEn": "Namibia",
+      "nameZh": "纳米比亚",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=na",
+      "appStoreBaseUrl": "https://apps.apple.com/na/"
+    },
+    {
+      "isoCode": "NE",
+      "countryCode": "ne",
+      "storefrontId": "143534",
+      "nameEn": "Niger",
+      "nameZh": "尼日尔",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=ne",
+      "appStoreBaseUrl": "https://apps.apple.com/ne/"
+    },
+    {
+      "isoCode": "NG",
+      "countryCode": "ng",
+      "storefrontId": "143561",
+      "nameEn": "Nigeria",
+      "nameZh": "尼日利亚",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=ng",
+      "appStoreBaseUrl": "https://apps.apple.com/ng/"
+    },
+    {
+      "isoCode": "NI",
+      "countryCode": "ni",
+      "storefrontId": "143512",
+      "nameEn": "Nicaragua",
+      "nameZh": "尼加拉瓜",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=ni",
+      "appStoreBaseUrl": "https://apps.apple.com/ni/"
+    },
+    {
+      "isoCode": "NL",
+      "countryCode": "nl",
+      "storefrontId": "143452",
+      "nameEn": "Netherlands",
+      "nameZh": "荷兰",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=nl",
+      "appStoreBaseUrl": "https://apps.apple.com/nl/"
+    },
+    {
+      "isoCode": "NO",
+      "countryCode": "no",
+      "storefrontId": "143457",
+      "nameEn": "Norway",
+      "nameZh": "挪威",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=no",
+      "appStoreBaseUrl": "https://apps.apple.com/no/"
+    },
+    {
+      "isoCode": "NP",
+      "countryCode": "np",
+      "storefrontId": "143484",
+      "nameEn": "Nepal",
+      "nameZh": "尼泊尔",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=np",
+      "appStoreBaseUrl": "https://apps.apple.com/np/"
+    },
+    {
+      "isoCode": "NR",
+      "countryCode": "nr",
+      "storefrontId": "143606",
+      "nameEn": "Nauru",
+      "nameZh": "瑙鲁",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=nr",
+      "appStoreBaseUrl": "https://apps.apple.com/nr/"
+    },
+    {
+      "isoCode": "NZ",
+      "countryCode": "nz",
+      "storefrontId": "143461",
+      "nameEn": "New Zealand",
+      "nameZh": "新西兰",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=nz",
+      "appStoreBaseUrl": "https://apps.apple.com/nz/"
+    },
+    {
+      "isoCode": "OM",
+      "countryCode": "om",
+      "storefrontId": "143562",
+      "nameEn": "Oman",
+      "nameZh": "阿曼",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=om",
+      "appStoreBaseUrl": "https://apps.apple.com/om/"
+    },
+    {
+      "isoCode": "PA",
+      "countryCode": "pa",
+      "storefrontId": "143485",
+      "nameEn": "Panama",
+      "nameZh": "巴拿马",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=pa",
+      "appStoreBaseUrl": "https://apps.apple.com/pa/"
+    },
+    {
+      "isoCode": "PE",
+      "countryCode": "pe",
+      "storefrontId": "143507",
+      "nameEn": "Peru",
+      "nameZh": "秘鲁",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=pe",
+      "appStoreBaseUrl": "https://apps.apple.com/pe/"
+    },
+    {
+      "isoCode": "PG",
+      "countryCode": "pg",
+      "storefrontId": "143597",
+      "nameEn": "Papua New Guinea",
+      "nameZh": "巴布亚新几内亚",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=pg",
+      "appStoreBaseUrl": "https://apps.apple.com/pg/"
+    },
+    {
+      "isoCode": "PH",
+      "countryCode": "ph",
+      "storefrontId": "143474",
+      "nameEn": "Philippines",
+      "nameZh": "菲律宾",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=ph",
+      "appStoreBaseUrl": "https://apps.apple.com/ph/"
+    },
+    {
+      "isoCode": "PK",
+      "countryCode": "pk",
+      "storefrontId": "143477",
+      "nameEn": "Pakistan",
+      "nameZh": "巴基斯坦",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=pk",
+      "appStoreBaseUrl": "https://apps.apple.com/pk/"
+    },
+    {
+      "isoCode": "PL",
+      "countryCode": "pl",
+      "storefrontId": "143478",
+      "nameEn": "Poland",
+      "nameZh": "波兰",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=pl",
+      "appStoreBaseUrl": "https://apps.apple.com/pl/"
+    },
+    {
+      "isoCode": "PT",
+      "countryCode": "pt",
+      "storefrontId": "143453",
+      "nameEn": "Portugal",
+      "nameZh": "葡萄牙",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=pt",
+      "appStoreBaseUrl": "https://apps.apple.com/pt/"
+    },
+    {
+      "isoCode": "PW",
+      "countryCode": "pw",
+      "storefrontId": "143595",
+      "nameEn": "Palau",
+      "nameZh": "帕劳",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=pw",
+      "appStoreBaseUrl": "https://apps.apple.com/pw/"
+    },
+    {
+      "isoCode": "PY",
+      "countryCode": "py",
+      "storefrontId": "143513",
+      "nameEn": "Paraguay",
+      "nameZh": "巴拉圭",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=py",
+      "appStoreBaseUrl": "https://apps.apple.com/py/"
+    },
+    {
+      "isoCode": "QA",
+      "countryCode": "qa",
+      "storefrontId": "143498",
+      "nameEn": "Qatar",
+      "nameZh": "卡塔尔",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=qa",
+      "appStoreBaseUrl": "https://apps.apple.com/qa/"
+    },
+    {
+      "isoCode": "RO",
+      "countryCode": "ro",
+      "storefrontId": "143487",
+      "nameEn": "Romania",
+      "nameZh": "罗马尼亚",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=ro",
+      "appStoreBaseUrl": "https://apps.apple.com/ro/"
+    },
+    {
+      "isoCode": "RS",
+      "countryCode": "rs",
+      "storefrontId": "143500",
+      "nameEn": "Serbia",
+      "nameZh": "塞尔维亚",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=rs",
+      "appStoreBaseUrl": "https://apps.apple.com/rs/"
+    },
+    {
+      "isoCode": "RU",
+      "countryCode": "ru",
+      "storefrontId": "143469",
+      "nameEn": "Russia",
+      "nameZh": "俄罗斯",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=ru",
+      "appStoreBaseUrl": "https://apps.apple.com/ru/"
+    },
+    {
+      "isoCode": "RW",
+      "countryCode": "rw",
+      "storefrontId": "143621",
+      "nameEn": "Rwanda",
+      "nameZh": "卢旺达",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=rw",
+      "appStoreBaseUrl": "https://apps.apple.com/rw/"
+    },
+    {
+      "isoCode": "SA",
+      "countryCode": "sa",
+      "storefrontId": "143479",
+      "nameEn": "Saudi Arabia",
+      "nameZh": "沙特阿拉伯",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=sa",
+      "appStoreBaseUrl": "https://apps.apple.com/sa/"
+    },
+    {
+      "isoCode": "SB",
+      "countryCode": "sb",
+      "storefrontId": "143601",
+      "nameEn": "Solomon Islands",
+      "nameZh": "所罗门群岛",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=sb",
+      "appStoreBaseUrl": "https://apps.apple.com/sb/"
+    },
+    {
+      "isoCode": "SC",
+      "countryCode": "sc",
+      "storefrontId": "143599",
+      "nameEn": "Seychelles",
+      "nameZh": "塞舌尔",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=sc",
+      "appStoreBaseUrl": "https://apps.apple.com/sc/"
+    },
+    {
+      "isoCode": "SE",
+      "countryCode": "se",
+      "storefrontId": "143456",
+      "nameEn": "Sweden",
+      "nameZh": "瑞典",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=se",
+      "appStoreBaseUrl": "https://apps.apple.com/se/"
+    },
+    {
+      "isoCode": "SG",
+      "countryCode": "sg",
+      "storefrontId": "143464",
+      "nameEn": "Singapore",
+      "nameZh": "新加坡",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=sg",
+      "appStoreBaseUrl": "https://apps.apple.com/sg/"
+    },
+    {
+      "isoCode": "SI",
+      "countryCode": "si",
+      "storefrontId": "143499",
+      "nameEn": "Slovenia",
+      "nameZh": "斯洛文尼亚",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=si",
+      "appStoreBaseUrl": "https://apps.apple.com/si/"
+    },
+    {
+      "isoCode": "SK",
+      "countryCode": "sk",
+      "storefrontId": "143496",
+      "nameEn": "Slovakia",
+      "nameZh": "斯洛伐克",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=sk",
+      "appStoreBaseUrl": "https://apps.apple.com/sk/"
+    },
+    {
+      "isoCode": "SL",
+      "countryCode": "sl",
+      "storefrontId": "143600",
+      "nameEn": "Sierra Leone",
+      "nameZh": "塞拉利昂",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=sl",
+      "appStoreBaseUrl": "https://apps.apple.com/sl/"
+    },
+    {
+      "isoCode": "SN",
+      "countryCode": "sn",
+      "storefrontId": "143535",
+      "nameEn": "Senegal",
+      "nameZh": "塞内加尔",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=sn",
+      "appStoreBaseUrl": "https://apps.apple.com/sn/"
+    },
+    {
+      "isoCode": "SR",
+      "countryCode": "sr",
+      "storefrontId": "143554",
+      "nameEn": "Suriname",
+      "nameZh": "苏里南",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=sr",
+      "appStoreBaseUrl": "https://apps.apple.com/sr/"
+    },
+    {
+      "isoCode": "ST",
+      "countryCode": "st",
+      "storefrontId": "143598",
+      "nameEn": "São Tomé & Príncipe",
+      "nameZh": "圣多美和普林西比",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=st",
+      "appStoreBaseUrl": "https://apps.apple.com/st/"
+    },
+    {
+      "isoCode": "SV",
+      "countryCode": "sv",
+      "storefrontId": "143506",
+      "nameEn": "El Salvador",
+      "nameZh": "萨尔瓦多",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=sv",
+      "appStoreBaseUrl": "https://apps.apple.com/sv/"
+    },
+    {
+      "isoCode": "SZ",
+      "countryCode": "sz",
+      "storefrontId": "143602",
+      "nameEn": "Eswatini",
+      "nameZh": "斯威士兰",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=sz",
+      "appStoreBaseUrl": "https://apps.apple.com/sz/"
+    },
+    {
+      "isoCode": "TC",
+      "countryCode": "tc",
+      "storefrontId": "143552",
+      "nameEn": "Turks & Caicos Islands",
+      "nameZh": "特克斯和凯科斯群岛",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=tc",
+      "appStoreBaseUrl": "https://apps.apple.com/tc/"
+    },
+    {
+      "isoCode": "TD",
+      "countryCode": "td",
+      "storefrontId": "143581",
+      "nameEn": "Chad",
+      "nameZh": "乍得",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=td",
+      "appStoreBaseUrl": "https://apps.apple.com/td/"
+    },
+    {
+      "isoCode": "TH",
+      "countryCode": "th",
+      "storefrontId": "143475",
+      "nameEn": "Thailand",
+      "nameZh": "泰国",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=th",
+      "appStoreBaseUrl": "https://apps.apple.com/th/"
+    },
+    {
+      "isoCode": "TJ",
+      "countryCode": "tj",
+      "storefrontId": "143603",
+      "nameEn": "Tajikistan",
+      "nameZh": "塔吉克斯坦",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=tj",
+      "appStoreBaseUrl": "https://apps.apple.com/tj/"
+    },
+    {
+      "isoCode": "TM",
+      "countryCode": "tm",
+      "storefrontId": "143604",
+      "nameEn": "Turkmenistan",
+      "nameZh": "土库曼斯坦",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=tm",
+      "appStoreBaseUrl": "https://apps.apple.com/tm/"
+    },
+    {
+      "isoCode": "TN",
+      "countryCode": "tn",
+      "storefrontId": "143536",
+      "nameEn": "Tunisia",
+      "nameZh": "突尼斯",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=tn",
+      "appStoreBaseUrl": "https://apps.apple.com/tn/"
+    },
+    {
+      "isoCode": "TO",
+      "countryCode": "to",
+      "storefrontId": "143608",
+      "nameEn": "Tonga",
+      "nameZh": "汤加",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=to",
+      "appStoreBaseUrl": "https://apps.apple.com/to/"
+    },
+    {
+      "isoCode": "TR",
+      "countryCode": "tr",
+      "storefrontId": "143480",
+      "nameEn": "Türkiye",
+      "nameZh": "土耳其",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=tr",
+      "appStoreBaseUrl": "https://apps.apple.com/tr/"
+    },
+    {
+      "isoCode": "TT",
+      "countryCode": "tt",
+      "storefrontId": "143551",
+      "nameEn": "Trinidad & Tobago",
+      "nameZh": "特立尼达和多巴哥",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=tt",
+      "appStoreBaseUrl": "https://apps.apple.com/tt/"
+    },
+    {
+      "isoCode": "TW",
+      "countryCode": "tw",
+      "storefrontId": "143470",
+      "nameEn": "Taiwan",
+      "nameZh": "台湾",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=tw",
+      "appStoreBaseUrl": "https://apps.apple.com/tw/"
+    },
+    {
+      "isoCode": "TZ",
+      "countryCode": "tz",
+      "storefrontId": "143572",
+      "nameEn": "Tanzania",
+      "nameZh": "坦桑尼亚",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=tz",
+      "appStoreBaseUrl": "https://apps.apple.com/tz/"
+    },
+    {
+      "isoCode": "UA",
+      "countryCode": "ua",
+      "storefrontId": "143492",
+      "nameEn": "Ukraine",
+      "nameZh": "乌克兰",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=ua",
+      "appStoreBaseUrl": "https://apps.apple.com/ua/"
+    },
+    {
+      "isoCode": "UG",
+      "countryCode": "ug",
+      "storefrontId": "143537",
+      "nameEn": "Uganda",
+      "nameZh": "乌干达",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=ug",
+      "appStoreBaseUrl": "https://apps.apple.com/ug/"
+    },
+    {
+      "isoCode": "US",
+      "countryCode": "us",
+      "storefrontId": "143441",
+      "nameEn": "United States",
+      "nameZh": "美国",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=us",
+      "appStoreBaseUrl": "https://apps.apple.com/us/"
+    },
+    {
+      "isoCode": "UY",
+      "countryCode": "uy",
+      "storefrontId": "143514",
+      "nameEn": "Uruguay",
+      "nameZh": "乌拉圭",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=uy",
+      "appStoreBaseUrl": "https://apps.apple.com/uy/"
+    },
+    {
+      "isoCode": "UZ",
+      "countryCode": "uz",
+      "storefrontId": "143566",
+      "nameEn": "Uzbekistan",
+      "nameZh": "乌兹别克斯坦",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=uz",
+      "appStoreBaseUrl": "https://apps.apple.com/uz/"
+    },
+    {
+      "isoCode": "VC",
+      "countryCode": "vc",
+      "storefrontId": "143550",
+      "nameEn": "St. Vincent & Grenadines",
+      "nameZh": "圣文森特和格林纳丁斯",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=vc",
+      "appStoreBaseUrl": "https://apps.apple.com/vc/"
+    },
+    {
+      "isoCode": "VE",
+      "countryCode": "ve",
+      "storefrontId": "143502",
+      "nameEn": "Venezuela",
+      "nameZh": "委内瑞拉",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=ve",
+      "appStoreBaseUrl": "https://apps.apple.com/ve/"
+    },
+    {
+      "isoCode": "VG",
+      "countryCode": "vg",
+      "storefrontId": "143543",
+      "nameEn": "British Virgin Islands",
+      "nameZh": "英属维尔京群岛",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=vg",
+      "appStoreBaseUrl": "https://apps.apple.com/vg/"
+    },
+    {
+      "isoCode": "VN",
+      "countryCode": "vn",
+      "storefrontId": "143471",
+      "nameEn": "Vietnam",
+      "nameZh": "越南",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=vn",
+      "appStoreBaseUrl": "https://apps.apple.com/vn/"
+    },
+    {
+      "isoCode": "VU",
+      "countryCode": "vu",
+      "storefrontId": "143609",
+      "nameEn": "Vanuatu",
+      "nameZh": "瓦努阿图",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=vu",
+      "appStoreBaseUrl": "https://apps.apple.com/vu/"
+    },
+    {
+      "isoCode": "XK",
+      "countryCode": "xk",
+      "storefrontId": "143624",
+      "nameEn": "Kosovo",
+      "nameZh": "科索沃",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=xk",
+      "appStoreBaseUrl": "https://apps.apple.com/xk/"
+    },
+    {
+      "isoCode": "YE",
+      "countryCode": "ye",
+      "storefrontId": "143571",
+      "nameEn": "Yemen",
+      "nameZh": "也门",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=ye",
+      "appStoreBaseUrl": "https://apps.apple.com/ye/"
+    },
+    {
+      "isoCode": "ZA",
+      "countryCode": "za",
+      "storefrontId": "143472",
+      "nameEn": "South Africa",
+      "nameZh": "南非",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=za",
+      "appStoreBaseUrl": "https://apps.apple.com/za/"
+    },
+    {
+      "isoCode": "ZM",
+      "countryCode": "zm",
+      "storefrontId": "143622",
+      "nameEn": "Zambia",
+      "nameZh": "赞比亚",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=zm",
+      "appStoreBaseUrl": "https://apps.apple.com/zm/"
+    },
+    {
+      "isoCode": "ZW",
+      "countryCode": "zw",
+      "storefrontId": "143605",
+      "nameEn": "Zimbabwe",
+      "nameZh": "津巴布韦",
+      "chartsUrl": "https://storeswitcher.com/tools/app-store-top-charts?c1=zw",
+      "appStoreBaseUrl": "https://apps.apple.com/zw/"
+    }
+  ]
+}
