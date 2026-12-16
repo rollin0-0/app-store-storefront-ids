@@ -10,6 +10,7 @@
 
 import argparse
 import json
+import ssl
 import sys
 import urllib.parse
 import urllib.request
@@ -18,12 +19,24 @@ from pathlib import Path
 DATASET_PATH = Path(__file__).resolve().parent.parent / "data" / "storefront-ids.json"
 
 
+def build_ssl_context():
+    try:
+        import certifi  # type: ignore
+
+        return ssl.create_default_context(cafile=certifi.where())
+    except Exception:
+        return ssl.create_default_context()
+
+
+SSL_CONTEXT = build_ssl_context()
+
+
 def lookup_country(query: str, country: str):
     key = "id" if query.isdigit() else "bundleId"
     params = urllib.parse.urlencode({key: query, "country": country})
     url = f"https://itunes.apple.com/lookup?{params}"
     req = urllib.request.Request(url, headers={"Accept": "application/json", "User-Agent": "app-store-storefront-ids/1.0"})
-    with urllib.request.urlopen(req, timeout=12) as resp:
+    with urllib.request.urlopen(req, timeout=12, context=SSL_CONTEXT) as resp:
         data = json.loads(resp.read().decode("utf-8"))
     results = data.get("results") or []
     return results[0] if results else None
